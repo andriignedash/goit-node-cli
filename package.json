@@ -1,0 +1,27 @@
+{
+  "name": "goit-node-cli",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "list": "node index.js -a list",
+    "get": "node index.js -a get -i 05olLMgyVQdWRwgKfg5J6",
+    "add": "node index.js -a add -n Mango -e mango@gmail.com -p 322-22-22",
+    "remove": "node index.js -a remove -i qdggE76Jtbfd9eWJHrssH"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andriignedash/goit-node-cli.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/andriignedash/goit-node-cli/issues"
+  },
+  "homepage": "https://github.com/andriignedash/goit-node-cli#readme",
+  "description": "",
+  "dependencies": {
+    "commander": "^14.0.0"
+  }
+}
